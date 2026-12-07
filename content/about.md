@@ -11,14 +11,17 @@ All the Arcane Cleaner stories are inspired by some of my favorite fantasy and S
 
 * Books:
     * The Lord of The Rings by J.R.R. Tolkien
-    * Bartimaeus Series by Jonathan Stroud 
-
+    * Bartimaeus Series by Jonathan Stroud
+    * Grimms' Fariy Tales by Brothers Grimm
+    * Hitchhikers Guide Series by Douglas Adams
+    * 
 * Games:
     * Arcanum: of Steamworks & Magika Obscura by Troika Games
     * Vicera Cleanup Detail by RuneStorm
     * The Darksouls Series by Fromsoft
-
+    * The Elder Scrolls Series by Bethesda
+    * The Fallout Series by Bethesda [(as well as other devs like Obsidian)](https://en.wikipedia.org/wiki/Fallout_(franchise))
 * Movies & TV:
-    *
-
+    * 
 * Miscellaneous:
+    * Check back for more inspirations as they come to me!
