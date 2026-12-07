@@ -8,15 +8,16 @@ title = 'Arcane Cleaners - Story 1'
 ## Character Details
 list of characteristics on each main character as they are fleshed out.
 
-*Skjöld (The Stag) 
-	*Dwarf
-	*Male
-	*4'7"
-	*150 years old (looks about 65 in human years)
-*Kitt (The Dewclaw) Shornleaves
-	*Wood Elf
-	*non-binary? They/Them
-	*25 (elves live up to the high hundreds of years, so they're very young from an elven viewpoint)
+*Skjöld (The Stag)  
+	*Dwarf  
+	*Male  
+	*4'7"  
+	*150 years old (looks about 65 in human years)  
+
+*Kitt (The Dewclaw) Shornleaves  
+	*Wood Elf  
+	*non-binary? They/Them  
+	*25 (elves live up to the high hundreds of years, so they're very young from an elven viewpoint)  
 ## Outline  
 *Part 1: Casing the joint  
     *drive up to the place, it's Dewclaw's first time in a car and they don't care for cars or mechanical things. Stag then reveals that he made the car himself.  
